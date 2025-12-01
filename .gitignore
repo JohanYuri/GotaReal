@@ -1,0 +1,73 @@
+# WordPress Core
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-content/languages
+/wp-content/plugins/index.php
+/wp-content/themes/index.php
+index.php
+license.txt
+readme.html
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-config-sample.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+xmlrpc.php
+
+# Configuración (contiene credenciales sensibles)
+wp-config.php
+
+# Caché y logs
+*.log
+wp-content/cache/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/upgrade/
+
+# Uploads (opcional: descomentar si no quieres versionar imágenes/archivos subidos)
+# wp-content/uploads/
+
+# Plugins (opcional: puedes versionar plugins personalizados)
+wp-content/plugins/
+
+# Themes (opcional: versiona solo tus temas personalizados)
+# wp-content/themes/twenty*/
+
+# Sistema operativo
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editores e IDEs
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node (si usas npm/webpack)
+node_modules/
+npm-debug.log
+
+# Composer
+/vendor/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.backup
+.htaccess.bak
